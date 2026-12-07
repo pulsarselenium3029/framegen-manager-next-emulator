@@ -1,0 +1,7 @@
+{
+  "package": "framegen-manager-next-emulator",
+  "target": "FrameGen Manager Next DLSS 5 Utility",
+  "version": "v2.4.5",
+  "arch": "x86_64",
+  "salt": "273d76"
+}
